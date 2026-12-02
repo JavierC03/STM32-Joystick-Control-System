@@ -1,0 +1,19 @@
+# Build directories
+Debug/
+Release/
+
+# Object and dependency files
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# STM32CubeIDE temporary files
+*.launch
+
+# Backup files
+*~
+*.bak
